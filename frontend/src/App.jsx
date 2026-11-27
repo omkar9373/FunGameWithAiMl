@@ -231,7 +231,7 @@ function App() {
                 <button
                   key={num}
                   onClick={() => setSelectedNumber(num)}
-                  className={`w-12 h-12 rounded-2xl text-white font-black text-xl flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 shadow-lg hover:shadow-xl ${numberColors[i]} ${selectedNumber === num ? 'scale-110 ring-4 ring-offset-4 ring-offset-[#0f172a] ring-white shadow-[0_0_20px_currentColor]' : 'opacity-80 hover:opacity-100 hover:rounded-xl'}`}
+                  className={`w-12 h-12 rounded-2xl text-white font-black text-3xl leading-none flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 shadow-lg hover:shadow-xl ${numberColors[i]} ${selectedNumber === num ? 'scale-110 ring-4 ring-offset-4 ring-offset-[#0f172a] ring-white shadow-[0_0_20px_currentColor]' : 'opacity-80 hover:opacity-100 hover:rounded-xl'}`}
                 >
                   {num}
                 </button>
@@ -283,7 +283,7 @@ function App() {
                         key={item.id || idx}
                         className="bg-[#081229]/80 border border-sky-500/20 hover:border-cyan-400/50 rounded-xl p-1.5 flex flex-col items-center justify-center transition-all duration-300 hover:scale-105 hover:shadow-[0_0_12px_rgba(14,165,233,0.3)] group/rec"
                       >
-                        <span className={`w-8 h-8 rounded-lg text-white font-black text-base flex items-center justify-center shadow-md transition-transform group-hover/rec:scale-110 ${numberColors[colorIdx] || 'bg-sky-500 shadow-sky-500/50'}`}>
+                        <span className={`w-8 h-8 rounded-lg text-white font-black text-2xl leading-none flex items-center justify-center shadow-md transition-transform group-hover/rec:scale-110 ${numberColors[colorIdx] || 'bg-sky-500 shadow-sky-500/50'}`}>
                           {item.value}
                         </span>
                         <span className="text-[9px] text-sky-300/70 font-semibold mt-1 group-hover/rec:text-cyan-300">
@@ -366,7 +366,7 @@ function App() {
                             {missingNumbers['10m'].map(num => (
                               <span 
                                 key={num}
-                                className={`w-8 h-8 rounded-xl text-white font-black text-sm flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-125 cursor-default ${getNumberColorClass(num)}`}
+                                className={`w-8 h-8 rounded-xl text-white font-black text-2xl leading-none flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-125 cursor-default ${getNumberColorClass(num)}`}
                                 title={`नंबर ${num} गेल्या १० मिनिटांत आलेला नाही`}
                               >
                                 {num}
@@ -401,7 +401,7 @@ function App() {
                             {missingNumbers['15m'].map(num => (
                               <span 
                                 key={num}
-                                className={`w-8 h-8 rounded-xl text-white font-black text-sm flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-125 cursor-default ${getNumberColorClass(num)}`}
+                                className={`w-8 h-8 rounded-xl text-white font-black text-2xl leading-none flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-125 cursor-default ${getNumberColorClass(num)}`}
                                 title={`नंबर ${num} गेल्या १५ मिनिटांत आलेला नाही`}
                               >
                                 {num}
@@ -436,7 +436,7 @@ function App() {
                             {missingNumbers['20m'].map(num => (
                               <span 
                                 key={num}
-                                className={`w-8 h-8 rounded-xl text-white font-black text-sm flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-125 cursor-default ${getNumberColorClass(num)}`}
+                                className={`w-8 h-8 rounded-xl text-white font-black text-2xl leading-none flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-125 cursor-default ${getNumberColorClass(num)}`}
                                 title={`नंबर ${num} गेल्या २० मिनिटांत आलेला नाही`}
                               >
                                 {num}
@@ -533,7 +533,7 @@ function App() {
                     {topCandidates.map((item, idx) => (
                       <div key={idx} className="bg-[#0f172a]/90 hover:bg-sky-900/50 rounded-xl px-3.5 py-2.5 flex items-center justify-between border border-sky-500/20 hover:border-cyan-400/50 transition-all duration-300 hover:translate-x-1 group/cand">
                         <div className="flex items-center gap-3">
-                          <span className={`w-7 h-7 rounded-lg flex items-center justify-center font-black text-xs shadow-md ${idx === 0 ? 'bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 font-black' : idx === 1 ? 'bg-gradient-to-br from-sky-400 to-cyan-500 text-slate-900' : 'bg-slate-800 text-sky-300 border border-sky-500/40'}`}>
+                          <span className={`w-7 h-7 rounded-lg flex items-center justify-center font-black text-base leading-none shadow-md ${idx === 0 ? 'bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 font-black' : idx === 1 ? 'bg-gradient-to-br from-sky-400 to-cyan-500 text-slate-900' : 'bg-slate-800 text-sky-300 border border-sky-500/40'}`}>
                             #{idx + 1}
                           </span>
                           <span className="font-black text-lg text-white">
